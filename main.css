@@ -152,6 +152,16 @@ p.intro-par {
 .author-result-item:hover {
     background-color: #8dd3c7;
 }
+
+.lookup-notice {
+    font-size: 0.85em;
+    color: #555;
+}
+
+.lookup-source {
+    grid-column: 1 / -1;
+    margin-top: 0.5ex;
+}
 /* SPDX-FileCopyrightText: 2024 Tim Hegemann <hegemann@informatik.uni-wuerzburg.de>
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
